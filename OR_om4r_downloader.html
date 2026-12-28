@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090711">
+<title>OR_om4rツ | Downloader</title>
+<style>
+:root{--bg:#090711;--panel:#12101d;--panel2:#191528;--purple:#a855f7;--cyan:#35d9ff;--text:#f5f1ff;--muted:#aaa2bb;--line:#302640;--danger:#ff5478}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#28133f 0,transparent 32%),radial-gradient(circle at 5% 45%,#101c35 0,transparent 30%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;min-height:100vh}
+.wrap{max-width:900px;margin:auto;padding:22px 16px 50px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:28px}.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:15px;background:linear-gradient(135deg,#7c3aed,#12bce8);display:grid;place-items:center;font-weight:900;font-size:19px;box-shadow:0 0 24px #8b5cf655}.brand h1{font-size:19px;margin:0;letter-spacing:.3px}.brand small{color:var(--muted);display:block;margin-top:4px;font-size:11px}.badge{border:1px solid #553a70;color:#d9b5ff;border-radius:30px;padding:8px 12px;font-size:11px;background:#1b1128}
+.hero{text-align:center;padding:22px 0 25px}.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:2px}.hero h2{font-size:clamp(27px,6vw,43px);margin:12px 0 9px;line-height:1.3}.hero h2 span{color:#c084fc;text-shadow:0 0 20px #a855f766}.hero p{color:var(--muted);font-size:13px;line-height:1.8;margin:0}
+.card{background:linear-gradient(145deg,#171323,#100e19);border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:0 18px 55px #0005}.label{display:block;color:#d7cce7;font-size:13px;margin:0 0 10px}.urlbox{display:flex;gap:9px;background:#0b0912;border:1px solid #3a2c4c;border-radius:14px;padding:8px;transition:.2s}.urlbox:focus-within{border-color:var(--purple);box-shadow:0 0 0 3px #a855f71c}.urlbox input{min-width:0;flex:1;background:transparent;border:0;outline:0;color:white;padding:10px;font-size:14px;direction:ltr;text-align:left}.btn{border:0;border-radius:11px;padding:12px 17px;color:white;font-weight:bold;cursor:pointer;background:linear-gradient(110deg,#9333ea,#6d28d9);box-shadow:0 5px 18px #9333ea33}.btn:active{transform:scale(.98)}.btn.secondary{background:#211a30;border:1px solid #49375e;box-shadow:none;color:#e8dafa}.btn:disabled{opacity:.55;cursor:not-allowed}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}.selectbox{background:#0e0b17;border:1px solid var(--line);border-radius:13px;padding:11px 13px}.selectbox label{display:block;color:var(--muted);font-size:11px;margin-bottom:7px}.selectbox select{width:100%;background:transparent;color:white;border:0;outline:0;font-size:13px}.selectbox option{background:#171323}.actions{display:flex;gap:10px;margin-top:16px}.actions .btn{flex:1;padding:14px}.status{display:none;margin-top:17px;padding:13px;border:1px solid #3a2b50;background:#100d19;border-radius:13px;font-size:12px;line-height:1.7;color:#d8c9e9}.status.show{display:block}.status.error{border-color:#713047;color:#ffb5c5}.status.ok{border-color:#23614e;color:#9af2cb}
+.section-title{display:flex;align-items:center;justify-content:space-between;margin:25px 2px 12px}.section-title h3{font-size:15px;margin:0}.section-title span{font-size:11px;color:var(--muted)}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.feature{background:#110e1a;border:1px solid #292137;border-radius:15px;padding:15px 12px}.feature b{display:block;font-size:12px;margin:9px 0 5px}.feature p{margin:0;color:var(--muted);font-size:10px;line-height:1.7}.icon{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;background:#2a1740;color:#d8a8ff;font-size:16px}
+.history{background:#110e1a;border:1px solid #292137;border-radius:15px;padding:14px;color:var(--muted);font-size:12px;line-height:1.8}.history-item{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #292137;padding:9px 0}.history-item:last-child{border:0}.history-item strong{color:#eee;font-weight:normal;direction:ltr;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+footer{text-align:center;color:#70677e;font-size:10px;margin-top:26px;line-height:1.8}.footbrand{color:#c084fc}
+@media(max-width:560px){.wrap{padding:16px 12px 35px}.card{padding:15px}.urlbox{flex-wrap:wrap}.urlbox input{width:100%;flex-basis:100%}.urlbox .btn{width:100%}.features{grid-template-columns:1fr}.feature{display:flex;gap:12px;align-items:center}.feature p{font-size:11px}.options{gap:8px}.actions{flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="brand"><div class="logo">OR</div><div><h1>OR_om4rツ</h1><small>SMART MEDIA DOWNLOADER</small></div></div>
+  <div class="badge">NEON EDITION • v1.0</div>
+</header>
+<section class="hero">
+  <div class="eyebrow">DOWNLOAD • SAVE • ENJOY</div>
+  <h2>حمّل محتواك <span>بسهولة</span></h2>
+  <p>حط الرابط، اختار الصيغة والجودة، وسيب الباقي للتطبيق.</p>
+</section>
+<main class="card">
+  <label class="label" for="url">رابط الفيديو أو الصوت</label>
+  <div class="urlbox">
+    <input id="url" type="url" placeholder="https://example.com/video" autocomplete="off">
+    <button class="btn secondary" id="paste">لصق الرابط</button>
+  </div>
+  <div class="options">
+    <div class="selectbox"><label for="format">نوع الملف</label><select id="format"><option value="mp4">فيديو MP4</option><option value="mp3">صوت MP3</option><option value="jpg">صورة</option></select></div>
+    <div class="selectbox"><label for="quality">الجودة</label><select id="quality"><option value="best">أفضل جودة</option><option value="1080">1080p</option><option value="720">720p</option><option value="480">480p</option><option value="320">320 kbps (للصوت)</option></select></div>
+  </div>
+  <div class="actions"><button class="btn" id="download">ابدأ التحميل</button><button class="btn secondary" id="clear">مسح</button></div>
+  <div class="status" id="status" role="status"></div>
+</main>
+<div class="section-title"><h3>مميزات OR Downloader</h3><span>واجهة الإصدار الأول</span></div>
+<section class="features">
+  <article class="feature"><div class="icon">⇩</div><div><b>تحميل سريع</b><p>واجهة بسيطة لبدء طلب التحميل ومتابعة حالته.</p></div></article>
+  <article class="feature"><div class="icon">♫</div><div><b>فيديو وصوت</b><p>اختيار صيغة الملف والجودة قبل إرسال الطلب.</p></div></article>
+  <article class="feature"><div class="icon">⌁</div><div><b>تصميم مريح</b><p>واجهة داكنة متوافقة مع شاشات الموبايل.</p></div></article>
+</section>
+<div class="section-title"><h3>آخر الروابط</h3><span id="count">0 عنصر</span></div>
+<section class="history" id="history">لسه مفيش روابط. أول رابط هتضيفه هيظهر هنا.</section>
+<div class="section-title"><h3>إعدادات الخادم</h3><span>مرة واحدة بعد النشر</span></div>
+<section class="history">
+  <label class="label" for="backendUrl">رابط Backend المنشور</label>
+  <div class="urlbox"><input id="backendUrl" type="url" placeholder="https://your-service.onrender.com"><button class="btn secondary" id="saveBackend">حفظ الرابط</button></div>
+  <div style="font-size:11px;color:#aaa2bb;margin-top:9px">الخانة دي بتتملأ بعد نشر ملفات الخادم الموجودة في الحزمة.</div>
+</section>
+<footer><span class="footbrand">OR_om4rツ</span> · صنع بحب للتقنية<br>استخدم التطبيق لتنزيل المحتوى المسموح لك بحفظه فقط.</footer>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const statusBox=$('status');
+function showStatus(msg,type=''){statusBox.textContent=msg;statusBox.className='status show '+type}
+$('paste').addEventListener('click',async()=>{
+  const input=$('url');
+  try{
+    // Native Android bridge: available when the APK wrapper exposes it.
+    if(window.Android && typeof window.Android.getClipboardText==='function'){
+      const copied=window.Android.getClipboardText();
+      if(copied){input.value=copied.trim();showStatus('تم لصق الرابط من الحافظة.','ok');return;}
+    }
+    if(navigator.clipboard && navigator.clipboard.readText){
+      const copied=await navigator.clipboard.readText();
+      if(copied && copied.trim()){
+        input.value=copied.trim();
+        showStatus('تم لصق الرابط من الحافظة.','ok');
+        return;
+      }
+    }
+    throw new Error('clipboard unavailable');
+  }catch(e){
+    // Browsers opening local content:// files often block clipboard access.
+    // Prompt provides a reliable manual fallback instead of a dead button.
+    input.focus();
+    const pasted=window.prompt('المتصفح منع القراءة التلقائية للحافظة. الصق الرابط هنا ثم اضغط موافق:','');
+    if(pasted && pasted.trim()){
+      input.value=pasted.trim();
+      showStatus('تم إدخال الرابط. راجعه قبل بدء التحميل.','ok');
+    }else{
+      showStatus('ما تمش إدخال رابط. اضغط مطولًا داخل خانة الرابط واختر «لصق».','error');
+    }
+  }
+});
+$('clear').addEventListener('click',()=>{$('url').value='';statusBox.className='status';$('url').focus()});
+function addHistory(url,format){let arr=JSON.parse(localStorage.getItem('or_history')||'[]');arr.unshift({url,format,date:new Date().toLocaleString('ar-EG')});arr=arr.slice(0,8);localStorage.setItem('or_history',JSON.stringify(arr));renderHistory()}
+function renderHistory(){let arr=JSON.parse(localStorage.getItem('or_history')||'[]');$('count').textContent=arr.length+' عنصر';$('history').innerHTML=arr.length?arr.map(x=>`<div class="history-item"><strong title="${escapeHtml(x.url)}">${escapeHtml(x.url)}</strong><span>${x.format.toUpperCase()}</span></div>`).join(''):'لسه مفيش روابط. أول رابط هتضيفه هيظهر هنا.'}
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+$('download').addEventListener('click',async()=>{
+ const url=$('url').value.trim(),format=$('format').value,quality=$('quality').value;
+ if(!url){showStatus('اكتب الرابط الأول. الخانة مش هتخمنه من عندها.','error');return}
+ try{new URL(url)}catch(e){showStatus('الرابط غير صحيح. تأكد إنه يبدأ بـ https:// أو http://','error');return}
+ const btn=$('download');btn.disabled=true;btn.textContent='جاري تحميل الفيديو...';
+ try{
+   const backend=(localStorage.getItem('or_backend_url')||'').trim().replace(/\\/$/,'');
+   if(!backend) throw new Error('لسه عنوان الخادم مش متحدد. بعد نشر الـ Backend، احفظ رابطه في إعدادات التطبيق.');
+   const response=await fetch(backend+'/api/download',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({url,format,quality})});
+   if(!response.ok){
+     let message='الخادم فشل في تحميل الرابط.';
+     try{const data=await response.json();if(data.error)message=data.error}catch(_){}
+     throw new Error(message);
+   }
+   const blob=await response.blob();
+   if(!blob.size) throw new Error('الخادم رجّع ملفًا فارغًا.');
+   const disposition=response.headers.get('Content-Disposition')||'';
+   const match=disposition.match(/filename="?([^";]+)"?/i);
+   const filename=match?decodeURIComponent(match[1]):('OR_om4r_download.'+(format==='mp3'?'mp3':format==='jpg'?'jpg':'mp4'));
+   const objectUrl=URL.createObjectURL(blob);
+   const a=document.createElement('a');a.href=objectUrl;a.download=filename;document.body.appendChild(a);a.click();a.remove();
+   setTimeout(()=>URL.revokeObjectURL(objectUrl),60000);
+   showStatus('بدأ حفظ الملف على جهازك.','ok');addHistory(url,format);
+ }catch(e){
+   showStatus(e.message||'تعذر الاتصال بخادم التحميل.','error');
+ }
+ finally{btn.disabled=false;btn.textContent='ابدأ التحميل'}
+});
+$('backendUrl').value=localStorage.getItem('or_backend_url')||'';
+$('saveBackend').addEventListener('click',()=>{
+ const v=$('backendUrl').value.trim().replace(/\\/$/,'');
+ if(!v){localStorage.removeItem('or_backend_url');showStatus('تم مسح رابط الخادم.','ok');return}
+ try{const u=new URL(v);if(u.protocol!=='https:'&&u.protocol!=='http:')throw 0;localStorage.setItem('or_backend_url',v);showStatus('تم حفظ رابط الخادم.','ok')}catch(e){showStatus('اكتب رابط خادم صحيح يبدأ بـ https://','error')}
+});
+renderHistory();
+</script>
+</body>
+</html>
